@@ -1,0 +1,17 @@
+{
+  "name": "battle-privs",
+  "version": "1.0.0",
+  "description": "Battle Privs - servidor multiplayer online (WebSocket) e jogo",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
